@@ -1,0 +1,10 @@
+package G4_animalEjercicio1;
+// author @dannita
+
+public class Perro extends Animal {
+
+    public Perro(String n, String a, int e, String r, String t) {
+        super(n, a, e, r, t);
+    }
+
+}

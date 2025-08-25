@@ -1,0 +1,19 @@
+# NetBeans build y dist
+/build/
+/dist/
+/nbbuild/
+
+/nbproject/private/  # Ignora private.xml y otras configuraciones locales
+
+# Archivos temporales y generados automáticamente
+*.nbattrs
+*.class
+*.log
+*.orig
+
+# Opcional: librerías locales
+lib/
+
+# Archivos jar generados automáticamente
+*.jar
+

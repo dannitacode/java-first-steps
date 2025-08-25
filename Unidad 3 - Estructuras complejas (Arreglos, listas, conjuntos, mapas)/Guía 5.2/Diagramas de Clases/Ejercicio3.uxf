@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>580</x>
+      <y>160</y>
+      <w>390</w>
+      <h>300</h>
+    </coordinates>
+    <panel_attributes>Ejercicio3::Cliente
+--
+-DNI: String
+-nombre: String
+-apellido: String
+-ciudad: String
+-direccion: String
+--
++Cliente(String DNI, String nombre, String apellido, String ciudad, String direccion): ctor
++getNombre(): String
++setNombre(String nombre): void
++getApellido(): String
++setApellido(String apellido): void
++getCiudad(): String
++setCiudad(String ciudad): void
++getDireccion(): String
++setDireccion(String direccion): void
++toString(): String
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>40</x>
+      <y>210</y>
+      <w>370</w>
+      <h>190</h>
+    </coordinates>
+    <panel_attributes>Ejercicio3::Directorio
+--
+~clientes: Map&lt;String, Cliente&gt;
+--
++Directorio(): ctor
++agregarCliente(String numeroDeTelefono, Cliente cliente): void
++buscarCliente(String numeroDeTelefono): Cliente
++buscarTelefono(String apellido): List&lt;String&gt;
++buscarClientesPorCiudad(String ciudad): List&lt;Cliente&gt;
++borrarCliente(String numeroDeTelefono): void
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>400</x>
+      <y>270</y>
+      <w>200</w>
+      <h>60</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+- clientes
+
+m1=0...*
+</panel_attributes>
+    <additional_attributes>180.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+</diagram>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="15.1">
+  <help_text/>
+  <zoom_level>10</zoom_level>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>540</x>
+      <y>90</y>
+      <w>450</w>
+      <h>290</h>
+    </coordinates>
+    <panel_attributes>Ejercicio5::Alumno
+--
+-legajo: long
+-apellido: String
+-nombre: String
+-anio: String
+--
++Alumno(long legajo, String apellido, String nombre, String anio): ctor
++getLegajo(): long
++setLegajo(long legajo): void
++getApellido(): String
++setApellido(String apellido): void
++getNombre(): String
++setNombre(String nombre): void
++getAnio(): String
++setAnio(String anio): void
++toString(): String
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>UMLClass</id>
+    <coordinates>
+      <x>30</x>
+      <y>150</y>
+      <w>400</w>
+      <h>160</h>
+    </coordinates>
+    <panel_attributes>Ejercicio5::Colegio
+--
+~alumnos: Map&lt;Long, Alumno&gt;
+--
++Colegio(): ctor
++agregarAlumno(Alumno alumno): void
++removerAlumno(long legajo): void
++listaAlumnosApellido(): void
++listaAlumnosApellidosPorCaracter(char inicialApellido): void
+--
+</panel_attributes>
+    <additional_attributes/>
+  </element>
+  <element>
+    <id>Relation</id>
+    <coordinates>
+      <x>420</x>
+      <y>220</y>
+      <w>140</w>
+      <h>50</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-
+- alumnos
+m1=1...*</panel_attributes>
+    <additional_attributes>120.0;20.0;10.0;20.0</additional_attributes>
+  </element>
+</diagram>
